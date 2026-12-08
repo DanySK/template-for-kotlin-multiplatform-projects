@@ -1,3 +1,39 @@
+## [0.3.16](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/compare/0.3.15...0.3.16) (2026-12-08)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#1213](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1213)) ([d8c6ea7](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/d8c6ea73fb5360ba07e8bc8cd47b0d9c7c79ed85))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#1216](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1216)) ([e9c6223](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/e9c6223d493dcc20c70685d27caadb993fa5c315))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1220](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1220)) ([da5de8d](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/da5de8dd9b78a79ae46a98ff8b1714de1559cd8d))
+* **deps:** update gradle to v9.9.0 ([#1207](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1207)) ([a6d044c](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/a6d044ccea31100ddc0716310c9d7209081181d7))
+* **deps:** update gradle to v9.9.1 ([#1209](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1209)) ([3d556ec](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/3d556ec15c01836b0169b7d896802001b48164f5))
+* **deps:** update gradle to v9.9.2 ([#1214](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1214)) ([ae947a2](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/ae947a25a619e5f8162069ecc859f83cb4c6bc1c))
+* **deps:** update node.js to v26.13.1 ([#1211](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1211)) ([9738e53](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/9738e530646b3daa4c924454869775837c1d4265))
+* **deps:** update node.js to v26.14.0 ([#1218](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1218)) ([78152b7](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/78152b73ce95ea911763c4e6c4b52bd764e2c4bb))
+* **deps:** update plugin publishoncentral to v9.3.0 ([#1206](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1206)) ([86e8b2f](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/86e8b2f4a8009fac51350a9ee14dedae87065899))
+* **deps:** update plugin publishoncentral to v9.3.1 ([#1208](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1208)) ([ed193c9](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/ed193c967f5aacb757e0fa8c7e76807dc3a5da22))
+* **deps:** update plugin publishoncentral to v9.3.2 ([#1210](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1210)) ([7d52dee](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/7d52deec79e177284926751c39c07110adf832d0))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#1215](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1215)) ([2167797](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/2167797601caab17d9b6e4816abff1fd6d731bb7))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#1223](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1223)) ([3cae03c](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/3cae03c5fef490238edac7201262273e9cc9fa49))
+
+### Build and continuous integration
+
+* add all missing targets ([2f6aaea](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/2f6aaea023bd59177bd715d8f979b277eba20368))
+* avoid deprecated delegates ([db70141](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/db70141621810d50edf2b19bc8bafa2a762f5981))
+* **deps:** update actions/setup-node action to v7.2.0 ([eaa7731](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/eaa77317af2b1148b35f99c9c36dcc87796a99ef))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.52 ([#1212](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1212)) ([7e98b6a](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/7e98b6a6806a226f59579bb47b451b34d65d2917))
+* disable the production of binaries that are not shipped on Central ([7ae5908](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/7ae590803500a127c220384ca1b0eb7ee2731f9c))
+* enable overwriting of existing git hooks during creation ([aec14a1](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/aec14a14f6fd30d0da4a5a68d3550f51832241a7))
+* modernize the kotlin build configuration ([07ef27e](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/07ef27e0768a41d4bd6200b5badedff4bd6b1d7a))
+* use https as url protocol ([de77772](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/de777722c85aa78d8a60bc3ceefea3eecd3b9405))
+
+### General maintenance
+
+* import the Alchemist's .editorconfig ([ad3a0ef](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/ad3a0ef41c160e5601fd214692e6660883fd7f9e))
+
 ## [0.3.15](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/compare/0.3.14...0.3.15) (2026-11-06)
 
 ### Dependency updates
