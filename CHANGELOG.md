@@ -1,3 +1,26 @@
+## [0.4.0](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/compare/0.3.16...0.4.0) (2026-12-21)
+
+### Dependency updates
+
+* **api-deps:** bump kotlin to 2.5.0, update the supported targets ([5daaaaa](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/5daaaaa3e56a733fd806329a2231aa9ebc7c8bea))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#1229](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1229)) ([25ef6cf](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/25ef6cf20cbbfbe9c83ba125b53ea174f2cf2cee))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#1230](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1230)) ([e7ed835](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/e7ed835d7d8538ec37499727fee71251a29ad09e))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#1232](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1232)) ([fd3919b](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/fd3919bdef332207e437890cb4f531c8e46543cd))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#1234](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1234)) ([fc7da2e](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/fc7da2e2d91c5055a15ba029c391c8b9cdfa4c50))
+* **deps:** update gradle to v9.9.4 ([#1226](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1226)) ([f8bd521](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/f8bd521d0c19b4096876e91b771a0fb458b754d6))
+* **deps:** update node.js to v26.15.0 ([#1225](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1225)) ([88a3bf5](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/88a3bf5feee1d18708b31b19a11d78caf35accfd))
+* **deps:** update node.js to v26.15.1 ([#1233](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1233)) ([a55df01](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/a55df01ffed5d60535d654f2195a1521fc7e9cb3))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1221](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1221)) ([3d0c7fc](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/3d0c7fcbb53611f618fd58236c9a72a02b38bbc3))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#1222](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1222)) ([e5ceb03](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/e5ceb03fd5dd8f06af6187faf6dfffd0f4ad7442))
+* **deps:** update plugin multijvmtesting to v4.5.16 ([#1227](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1227)) ([20f0659](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/20f0659c3506a63851480f8beadca0a3d6b41e59))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#1224](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1224)) ([2a7bbeb](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/2a7bbebd4466759ea85de3e1c34870c80b85bea9))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#1228](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1228)) ([b84cc01](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/b84cc0136d01914f3d15167c31125f16b279f765))
+* **deps:** update plugin publishoncentral to v9.4.0 ([#1231](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1231)) ([0134422](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/01344227942b3d19cd57400ddbbaf467abf5571c))
+
+### Build and continuous integration
+
+* default to parallel for Gradle 9.4+ ([6caeddd](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/6caedddf8e15e87a10512895d03c1a807fb8dfa0))
+
 ## [0.3.16](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/compare/0.3.15...0.3.16) (2026-12-08)
 
 ### Dependency updates
