@@ -1,3 +1,14 @@
+## [0.4.1](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/compare/0.4.0...0.4.1) (2026-12-24)
+
+### Bug Fixes
+
+* **release:** publish to npm through trusted publishing (OIDC) ([#1237](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1237)) ([98d496d](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/98d496d9d7057677aea8c87066a35a94bc796288))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([#1235](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1235)) ([fb0d30b](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/fb0d30b9828a914527194fd99b4f1d77ba5c1ff3))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([#1236](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/issues/1236)) ([7a8b9a8](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/commit/7a8b9a8a5009fcb606c6e2cae63c7c28599621b4))
+
 ## [0.4.0](https://github.com/DanySK/template-for-kotlin-multiplatform-projects/compare/0.3.16...0.4.0) (2026-12-21)
 
 ### Dependency updates
