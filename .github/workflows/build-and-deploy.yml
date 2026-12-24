@@ -36,7 +36,7 @@ jobs:
             dry = keywords.any? { |kw| branch.include?(kw) } ? '' : '--dry-run'
             puts "dry_run=#{dry}"
           RUBY
-      - uses: DanySK/build-check-deploy-gradle-action@4.0.54
+      - uses: DanySK/build-check-deploy-gradle-action@4.1.0
         with:
           deploy-command: >-
             ./gradlew
@@ -59,6 +59,7 @@ jobs:
     permissions:
       contents: write
       packages: write
+      id-token: write # npm trusted publishing (OIDC)
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -68,7 +69,7 @@ jobs:
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: package.json
-      - uses: DanySK/build-check-deploy-gradle-action@4.0.54
+      - uses: DanySK/build-check-deploy-gradle-action@4.1.0
         env:
           STAGING_REPO_ID: ${{ needs.staging-repo.outputs.staging-repo-id }}
         with:
@@ -83,7 +84,6 @@ jobs:
           github-token: ${{ github.token }}
           maven-central-username: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
           maven-central-password: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
-          npm-token: ${{ secrets.NPM_TOKEN }}
           signing-key: ${{ secrets.SIGNING_KEY }}
           signing-password: ${{ secrets.SIGNING_PASSWORD }}
 
